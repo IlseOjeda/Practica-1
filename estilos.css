@@ -1,0 +1,24 @@
+h1 {
+    background-color: #aedc99; 
+    color: #ffffff; 
+    padding: 20px 40px;
+    font-size: 46px; 
+    text-align: center; 
+    border-radius: 10px;
+}
+
+h2 {
+    border: none; 
+    color: #ffffff; 
+    background-color: #de94d5; 
+    padding: 8px;
+}
+
+p {
+    color: #60afce; 
+    padding: 5px; 
+}
+
+article {
+    border: 3px double gray;
+}
